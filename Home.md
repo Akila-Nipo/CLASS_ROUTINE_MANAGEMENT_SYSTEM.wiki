@@ -1,0 +1,1 @@
+Welcome to the CLASS_ROUTINE_MANAGEMENT_SYSTEM wiki!
