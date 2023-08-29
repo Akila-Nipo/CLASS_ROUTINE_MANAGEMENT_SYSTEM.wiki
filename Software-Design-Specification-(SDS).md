@@ -9,3 +9,5 @@
 ![](https://github.com/Akila-Nipo/CLASS_ROUTINE_MANAGEMENT_SYSTEM/blob/main/Wiki_Images/Screenshot%20from%202023-08-30%2004-26-14.png)
 ## Student Registration
 ![](https://github.com/Akila-Nipo/CLASS_ROUTINE_MANAGEMENT_SYSTEM/blob/main/Wiki_Images/Sequence%20Diagram%201.png)
+# Class Diagram
+![](https://github.com/Akila-Nipo/CLASS_ROUTINE_MANAGEMENT_SYSTEM/blob/main/Wiki_Images/Class_Diagram_Class%20Routine%20Management%20System_final.jpg)
